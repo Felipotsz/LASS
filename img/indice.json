@@ -1,0 +1,459 @@
+{
+ "logo/lass": [
+  {
+   "arquivo": "logo/lass.webp",
+   "w": 207,
+   "h": 89
+  }
+ ],
+ "logo/yanmar": [
+  {
+   "arquivo": "logo/yanmar.webp",
+   "w": 341,
+   "h": 43
+  }
+ ],
+ "logo/linkbelt": [
+  {
+   "arquivo": "logo/linkbelt.webp",
+   "w": 283,
+   "h": 81
+  }
+ ],
+ "logo/gehl": [
+  {
+   "arquivo": "logo/gehl.webp",
+   "w": 400,
+   "h": 85
+  }
+ ],
+ "logo/hangcha": [
+  {
+   "arquivo": "logo/hangcha.webp",
+   "w": 300,
+   "h": 52
+  }
+ ],
+ "logo/movilass": [
+  {
+   "arquivo": "logo/movilass.webp",
+   "w": 600,
+   "h": 175
+  }
+ ],
+ "foto/obra-yanmar": [
+  {
+   "arquivo": "foto/obra-yanmar-960.webp",
+   "w": 960,
+   "h": 411
+  },
+  {
+   "arquivo": "foto/obra-yanmar-1920.webp",
+   "w": 1920,
+   "h": 822
+  }
+ ],
+ "foto/frota-movilass": [
+  {
+   "arquivo": "foto/frota-movilass.webp",
+   "w": 1026,
+   "h": 781
+  }
+ ],
+ "foto/colaborador": [
+  {
+   "arquivo": "foto/colaborador.webp",
+   "w": 566,
+   "h": 570
+  }
+ ],
+ "foto/fundo-posvenda": [
+  {
+   "arquivo": "foto/fundo-posvenda-960.webp",
+   "w": 960,
+   "h": 310
+  },
+  {
+   "arquivo": "foto/fundo-posvenda-1920.webp",
+   "w": 1920,
+   "h": 620
+  }
+ ],
+ "foto/loja-lass": [
+  {
+   "arquivo": "foto/loja-lass-960.webp",
+   "w": 960,
+   "h": 360
+  },
+  {
+   "arquivo": "foto/loja-lass-1920.webp",
+   "w": 1920,
+   "h": 720
+  }
+ ],
+ "foto/mapa-sp": [
+  {
+   "arquivo": "foto/mapa-sp.webp",
+   "w": 674,
+   "h": 417
+  }
+ ],
+ "foto/pecas": [
+  {
+   "arquivo": "foto/pecas.webp",
+   "w": 380,
+   "h": 380
+  }
+ ],
+ "foto/pneus": [
+  {
+   "arquivo": "foto/pneus.webp",
+   "w": 380,
+   "h": 380
+  }
+ ],
+ "foto/assistencia": [
+  {
+   "arquivo": "foto/assistencia.webp",
+   "w": 380,
+   "h": 380
+  }
+ ],
+ "video/soterra": [
+  {
+   "arquivo": "video/soterra.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "video/vio30": [
+  {
+   "arquivo": "video/vio30.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "video/agrishow": [
+  {
+   "arquivo": "video/agrishow.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "maq/vio17": [
+  {
+   "arquivo": "maq/vio17-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/vio17-900.webp",
+   "w": 600,
+   "h": 600
+  }
+ ],
+ "maq/sv08": [
+  {
+   "arquivo": "maq/sv08-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/sv08-900.webp",
+   "w": 600,
+   "h": 600
+  }
+ ],
+ "maq/vio12": [
+  {
+   "arquivo": "maq/vio12.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/vio20": [
+  {
+   "arquivo": "maq/vio20.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/vio27": [
+  {
+   "arquivo": "maq/vio27.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/vio30": [
+  {
+   "arquivo": "maq/vio30.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/vio33": [
+  {
+   "arquivo": "maq/vio33-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/vio33-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/vio38": [
+  {
+   "arquivo": "maq/vio38-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/vio38-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/vio55": [
+  {
+   "arquivo": "maq/vio55.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/vio80": [
+  {
+   "arquivo": "maq/vio80.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/sv100": [
+  {
+   "arquivo": "maq/sv100-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/sv100-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/v3": [
+  {
+   "arquivo": "maq/v3.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/v3-2": [
+  {
+   "arquivo": "maq/v3-2-480.webp",
+   "w": 480,
+   "h": 320
+  },
+  {
+   "arquivo": "maq/v3-2-900.webp",
+   "w": 900,
+   "h": 600
+  }
+ ],
+ "maq/v3-3": [
+  {
+   "arquivo": "maq/v3-3-480.webp",
+   "w": 480,
+   "h": 720
+  },
+  {
+   "arquivo": "maq/v3-3-900.webp",
+   "w": 900,
+   "h": 1350
+  }
+ ],
+ "maq/v3-4": [
+  {
+   "arquivo": "maq/v3-4-480.webp",
+   "w": 480,
+   "h": 320
+  },
+  {
+   "arquivo": "maq/v3-4-900.webp",
+   "w": 900,
+   "h": 600
+  }
+ ],
+ "maq/v3-5": [
+  {
+   "arquivo": "maq/v3-5-480.webp",
+   "w": 480,
+   "h": 215
+  },
+  {
+   "arquivo": "maq/v3-5-900.webp",
+   "w": 900,
+   "h": 403
+  }
+ ],
+ "maq/lb130": [
+  {
+   "arquivo": "maq/lb130-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/lb130-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/lb145": [
+  {
+   "arquivo": "maq/lb145-480.webp",
+   "w": 480,
+   "h": 360
+  },
+  {
+   "arquivo": "maq/lb145-900.webp",
+   "w": 900,
+   "h": 675
+  }
+ ],
+ "maq/lb180": [
+  {
+   "arquivo": "maq/lb180-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/lb180-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/lb210": [
+  {
+   "arquivo": "maq/lb210-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/lb210-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/lb210lf": [
+  {
+   "arquivo": "maq/lb210lf-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/lb210lf-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/lb300": [
+  {
+   "arquivo": "maq/lb300-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/lb300-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/lb360": [
+  {
+   "arquivo": "maq/lb360-480.webp",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "arquivo": "maq/lb360-900.webp",
+   "w": 900,
+   "h": 900
+  }
+ ],
+ "maq/r134": [
+  {
+   "arquivo": "maq/r134.webp",
+   "w": 480,
+   "h": 375
+  }
+ ],
+ "maq/r180": [
+  {
+   "arquivo": "maq/r180.webp",
+   "w": 480,
+   "h": 339
+  }
+ ],
+ "maq/gblx900": [
+  {
+   "arquivo": "maq/gblx900.webp",
+   "w": 480,
+   "h": 339
+  }
+ ],
+ "maq/tx408": [
+  {
+   "arquivo": "maq/tx408.webp",
+   "w": 480,
+   "h": 339
+  }
+ ],
+ "maq/tx4017": [
+  {
+   "arquivo": "maq/tx4017.webp",
+   "w": 480,
+   "h": 339
+  }
+ ],
+ "maq/hc-eletrica": [
+  {
+   "arquivo": "maq/hc-eletrica.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/hc-diesel": [
+  {
+   "arquivo": "maq/hc-diesel-480.webp",
+   "w": 480,
+   "h": 360
+  },
+  {
+   "arquivo": "maq/hc-diesel-800.webp",
+   "w": 800,
+   "h": 600
+  }
+ ],
+ "maq/hc-diesel10t": [
+  {
+   "arquivo": "maq/hc-diesel10t.webp",
+   "w": 480,
+   "h": 280
+  }
+ ],
+ "maq/hc-glp": [
+  {
+   "arquivo": "maq/hc-glp.webp",
+   "w": 480,
+   "h": 480
+  }
+ ],
+ "maq/cbd15": [
+  {
+   "arquivo": "maq/cbd15.webp",
+   "w": 480,
+   "h": 480
+  }
+ ]
+}

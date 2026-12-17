@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LASS Máquinas e Equipamentos · conceito de redesenho</title>
+  <meta name="description" content="Conceito de redesenho do site da LASS Máquinas e Equipamentos, de Tietê/SP. Não é o site oficial.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0E1530">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <script>
+    // Aplica o tema antes de desenhar a página, para não piscar.
+    try {
+      var t = localStorage.getItem('lass-tema');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
+      document.documentElement.dataset.tema = t;
+    } catch (e) { document.documentElement.dataset.tema = 'claro'; }
+  </script>
+  <script type="module" crossorigin src="./assets/index-DToVSS-C.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-OlNkvfHb.css">
+</head>
+<body>
+  <noscript>Este site precisa de JavaScript. Fale com a LASS: (15) 3389-1010 · lass@lass.com.br</noscript>
+  <div id="root"></div>
+</body>
+</html>
